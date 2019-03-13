@@ -12,4 +12,4 @@
 ![ANDROID STUDIO](https://drive.google.com/file/d/1i4qvXj3N6gFjE4sSUHhyivX0aU4oL8MP/view?usp=drivesdk)
 
 ---
-[Kebutuhan Sistem]()
+[Kebutuhan Sistem](https://github.com/BlbliOlshop/Android-Studio.wiki.git)
